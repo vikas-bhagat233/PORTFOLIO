@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Vikas Bhagat — Full-Stack Developer, Ethereum Blockchain Architect, and Generative AI & Agentic Engineer (DBIT '27)."
+  />
+  <title>Vikas Bhagat • AI &amp; Web3 Architect Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- 3D Interactive Particle Network Canvas -->
+  <canvas id="particle-canvas" aria-hidden="true"></canvas>
+
+  <!-- Futuristic Ambient Glow Orbs -->
+  <div class="ambient-orb orb-cyan" aria-hidden="true"></div>
+  <div class="ambient-orb orb-purple" aria-hidden="true"></div>
+  <div class="ambient-orb orb-pink" aria-hidden="true"></div>
+
+  <!-- Top Glassmorphic Navigation -->
+  <nav class="navbar" aria-label="Primary Navigation">
+    <div class="container nav-inner">
+      <!-- Brand Logo -->
+      <a href="#home" class="brand" data-section="home">
+        <div class="brand-badge">
+          <div class="brand-badge-inner">
+            <span>VB</span>
+          </div>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">VIKAS BHAGAT</span>
+          <span class="brand-subtitle">
+            <span class="pulse-dot"></span>
+            AI &amp; WEB3 ARCHITECT
+          </span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <div class="nav-links" id="desktop-nav">
+        <a href="#home" class="nav-link active" data-section="home">Home</a>
+        <a href="#about" class="nav-link" data-section="about">About</a>
+        <a href="#education" class="nav-link" data-section="education">Education</a>
+        <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+        <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+        <a href="#certifications" class="nav-link" data-section="certifications">Certifications</a>
+        <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+      </div>
+
+      <!-- Direct CTA Button -->
+      <div class="nav-cta-wrap">
+        <a href="#contact" class="btn btn-primary btn-sm" data-section="contact">Let's Connect</a>
+      </div>
+
+      <!-- Mobile Menu Toggle -->
+      <button
+        type="button"
+        id="mobile-menu-btn"
+        class="mobile-menu-btn"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+      >
+        <svg class="icon icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="4" x2="20" y1="6" y2="6"></line>
+          <line x1="4" x2="20" y1="12" y2="12"></line>
+          <line x1="4" x2="20" y1="18" y2="18"></line>
+        </svg>
+        <svg class="icon icon-close hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18"></path>
+          <path d="m6 6 12 12"></path>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Dropdown -->
+    <div id="mobile-menu" class="mobile-menu hidden">
+      <a href="#home" class="mobile-nav-link" data-section="home">
+        <span>Home</span>
+        <span class="chevron" aria-hidden="true">&rsaquo;</span>
+      </a>
+      <a href="#about" class="mobile-nav-link" data-section="about">
+        <span>About</span>
+        <span class="chevron" aria-hidden="true">&rsaquo;</span>
+      </a>
+      <a href="#education" class="mobile-nav-link" data-section="education">
+        <span>Education</span>
+        <span class="chevron" aria-hidden="true">&rsaquo;</span>
+      </a>
+      <a href="#skills" class="mobile-nav-link" data-section="skills">
+        <span>Skills</span>
+        <span class="chevron" aria-hidden="true">&rsaquo;</span>
+      </a>
+      <a href="#projects" class="mobile-nav-link" data-section="projects">
+        <span>Projects</span>
+        <span class="chevron" aria-hidden="true">&rsaquo;</span>
+      </a>
+      <a href="#certifications" class="mobile-nav-link" data-section="certifications">
+        <span>Certifications</span>
+        <span class="chevron" aria-hidden="true">&rsaquo;</span>
+      </a>
+      <a href="#contact" class="mobile-nav-link" data-section="contact">
+        <span>Contact</span>
+        <span class="chevron" aria-hidden="true">&rsaquo;</span>
+      </a>
+      <div class="mobile-cta-wrap">
+        <a href="#contact" class="btn btn-primary btn-block" data-section="contact">Get in Touch</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <!-- HERO SECTION -->
+    <section id="home" class="hero-section">
+      <div class="container hero-grid">
+        <!-- Left Column -->
+        <div class="hero-left">
+          <div class="availability-pill">
+            <svg class="icon-sm text-cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"></path>
+            </svg>
+            <span>Available for Pioneering AI &amp; Web3 Roles</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <br class="desktop-break" />
+            <span class="gradient-text-hero">Vikas Bhagat</span>
+            <span class="pronouns-badge">He / Him</span>
+          </h1>
+
+          <!-- Dynamic Rotating Role -->
+          <div class="hero-role-wrap">
+            <span class="hero-role">
+              <svg class="icon-md text-purple" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <polyline points="4 17 10 11 4 5"></polyline>
+                <line x1="12" x2="20" y1="19" y2="19"></line>
+              </svg>
+              <span id="rotating-role" class="role-cursor">Full-Stack Developer</span>
+            </span>
+          </div>
+
+          <p class="hero-description">
+            B.Tech Computer Engineering &rsquo;27 at Don Bosco Institute of Technology (D.B.I.T).
+            Passionate about merging <strong>GPU-Accelerated GenAI</strong>,
+            <strong>Agentic Workflows</strong>, and <strong>Ethereum Smart Contracts</strong>
+            to engineer scalable, high-impact decentralized systems.
+          </p>
+
+          <!-- CTA Buttons -->
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary" data-section="projects">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+              <span>Explore 7+ Live Projects</span>
+            </a>
+
+            <a href="#contact" class="btn btn-outline-cyan" data-section="contact">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="m22 2-7 20-4-9-9-4Z"></path>
+                <path d="M22 2 11 13"></path>
+              </svg>
+              <span>Get in Touch</span>
+            </a>
+
+            <a
+              href="https://github.com/vikas-bhagat233"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-icon"
+              title="View Vikas's GitHub"
+              aria-label="View Vikas's GitHub"
+            >
+              <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                <path d="M9 18c-4.51 2-5-2-7-2"></path>
+              </svg>
+            </a>
+
+            <a
+              href="mailto:bhagatvikas554@gmail.com"
+              class="btn-icon"
+              title="Direct Email"
+              aria-label="Send direct email to Vikas Bhagat"
+            >
+              <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+            </a>
+          </div>
+
+          <!-- Quick High-Impact Metrics Grid -->
+          <div class="metrics-grid">
+            <div class="metric-card border-cyan">
+              <div class="metric-value text-cyan">9.27</div>
+              <div class="metric-label">DBIT CGPA</div>
+            </div>
+            <div class="metric-card border-purple">
+              <div class="metric-value text-purple">7+</div>
+              <div class="metric-label">Full Deployments</div>
+            </div>
+            <div class="metric-card border-emerald">
+              <div class="metric-value text-emerald">4+</div>
+              <div class="metric-label">Certifications</div>
+            </div>
+            <div class="metric-card border-pink">
+              <div class="metric-value text-pink">LabLab</div>
+              <div class="metric-label">Hackathon Finalist</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: 3D Holographic Card -->
+        <div class="hero-right">
+          <div class="holo-wrapper">
+            <div class="holo-aura" aria-hidden="true"></div>
+            <div class="holo-card" id="holo-card">
+              <div class="holo-grid-overlay" aria-hidden="true"></div>
+
+              <div class="avatar-frame">
+                <div class="avatar-ring">
+                  <div class="avatar-ring-inner"></div>
+                </div>
+                <img
+                  src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=80"
+                  alt="Vikas Bhagat"
+                  class="avatar-img"
+                />
+                <div class="active-badge">
+                  <span class="ping-dot"></span>
+                  <span>ACTIVE</span>
+                </div>
+              </div>
+
+              <h3 class="holo-name">Vikas Bhagat</h3>
+              <p class="holo-meta">DBIT &rsquo;27 &bull; Mumbai, India</p>
+
+              <div class="holo-tags">
+                <span class="tag-pill tag-cyan">&#9889; MI300X Compute</span>
+                <span class="tag-pill tag-purple">&#9939;&#65039; Solidity Web3</span>
+                <span class="tag-pill tag-emerald">&#129302; n8n &amp; RAG</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT & EDUCATION SECTION -->
+    <section id="about" class="section section-alt">
+      <div class="container section-stack">
+        <div class="section-header center">
+          <div class="section-eyebrow eyebrow-purple">
+            <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <rect width="16" height="16" x="4" y="4" rx="2"></rect>
+              <rect width="6" height="6" x="9" y="9" rx="1"></rect>
+              <path d="M15 2v2M15 20v2M2 15h2M2 9h2M20 15h2M20 9h2M9 2v2M9 20v2"></path>
+            </svg>
+            <span>Background &amp; Trajectory</span>
+          </div>
+          <h2 class="section-title">
+            About &amp; <span class="gradient-purple-pink">Education</span>
+          </h2>
+          <p class="section-subtitle">
+            Engineering intelligent systems through rigorous academic grounding and hands-on industry internship experience.
+          </p>
+        </div>
+
+        <div class="split-grid">
+          <!-- Narrative Card -->
+          <div class="glass-card narrative-card">
+            <h3 class="card-heading">
+              <svg class="icon-md text-cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <polyline points="4 17 10 11 4 5"></polyline>
+                <line x1="12" x2="20" y1="19" y2="19"></line>
+              </svg>
+              Engineering Philosophy
+            </h3>
+
+            <p class="body-copy">
+              As a Computer Engineering student at <strong>Don Bosco Institute of Technology (D.B.I.T)</strong> (B.E., expected May 2027), I focus on building resilient, automated architectures by integrating <strong>Generative AI, n8n workflow pipelines, and Google Cloud Platform (GCP)</strong>.
+            </p>
+
+            <div class="highlight-box">
+              <div class="highlight-title">
+                <svg class="icon-sm text-cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <circle cx="12" cy="8" r="6"></circle>
+                  <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+                </svg>
+                Web Development Internship &bull; Zidio Development
+              </div>
+              <p class="highlight-copy">
+                Collaborated with cross-functional software teams to engineer production modules, refining skills in scalable system design, API performance, and continuous integration.
+              </p>
+            </div>
+
+            <div class="tenets-block">
+              <div class="tenets-label">Key Engineering Tenets</div>
+              <div class="tenets-grid">
+                <div class="tenet-item">&#9889; GPU-Accelerated LLMs</div>
+                <div class="tenet-item">&#128274; Zero-Trust Web3 DApps</div>
+                <div class="tenet-item">&#129504; Contextual RAG Vector Search</div>
+                <div class="tenet-item">&#129302; Multi-Agent Orchestration</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Education Timeline -->
+          <div id="education" class="education-list">
+            <article class="edu-card edu-cyan">
+              <div class="edu-header">
+                <div>
+                  <h4 class="edu-title">Don Bosco Institute of Technology (D.B.I.T)</h4>
+                  <p class="edu-degree text-cyan">B.E., Computer Engineering</p>
+                </div>
+                <span class="edu-date date-cyan">Aug 2023 &ndash; May 2027</span>
+              </div>
+              <div class="edu-footer">
+                <div class="edu-score-wrap">
+                  <span class="muted">Current Grade:</span>
+                  <span class="score-pill score-emerald">9.27 / 10.00 CGPA</span>
+                </div>
+                <div class="edu-chips">
+                  <span class="chip">C Language</span>
+                  <span class="chip">Microsoft Azure</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="edu-card edu-purple">
+              <div class="edu-header">
+                <div>
+                  <h4 class="edu-title">SMT. CHM College, Ulhasnagar - 03</h4>
+                  <p class="edu-degree text-purple">Higher Secondary Certificate (HSC)</p>
+                </div>
+                <span class="edu-date date-purple">Oct 2021 &ndash; Mar 2023</span>
+              </div>
+              <div class="edu-footer">
+                <div class="edu-score-wrap">
+                  <span class="muted">Score:</span>
+                  <span class="score-pill score-purple">86.67%</span>
+                </div>
+                <div class="edu-chips">
+                  <span class="chip">HTML5</span>
+                  <span class="chip">CSS3 Web Layouts</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="edu-card edu-pink">
+              <div class="edu-header">
+                <div>
+                  <h4 class="edu-title">Fatima High School (Badlapur)</h4>
+                  <p class="edu-degree text-pink">Secondary School Certificate (SSC)</p>
+                </div>
+                <span class="edu-date date-pink">Jun 2009 &ndash; May 2021</span>
+              </div>
+              <div class="edu-footer">
+                <div class="edu-score-wrap">
+                  <span class="muted">Score:</span>
+                  <span class="score-pill score-pink">95.4% Distinction</span>
+                </div>
+                <span class="edu-note">Academic Excellence</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="section">
+      <div class="container section-stack">
+        <div class="section-header center">
+          <div class="section-eyebrow eyebrow-cyan">
+            <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <polyline points="16 18 22 12 16 6"></polyline>
+              <polyline points="8 6 2 12 8 18"></polyline>
+            </svg>
+            <span>Technical Arsenal</span>
+          </div>
+          <h2 class="section-title">
+            Categorized <span class="gradient-cyan-emerald">Skills Matrix</span>
+          </h2>
+          <p class="section-subtitle">
+            Engineered with high-throughput cloud compute, decentralized smart contracts, and production AI tools.
+          </p>
+        </div>
+
+        <div id="skills-grid" class="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="section section-alt">
+      <div class="container section-stack">
+        <div class="projects-header">
+          <div class="section-header">
+            <div class="section-eyebrow eyebrow-pink">
+              <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <polyline points="4 17 10 11 4 5"></polyline>
+                <line x1="12" x2="20" y1="19" y2="19"></line>
+              </svg>
+              <span>Production Implementations</span>
+            </div>
+            <h2 class="section-title">
+              Featured <span class="gradient-pink-cyan">Projects</span>
+            </h2>
+            <p class="section-subtitle">
+              Concise, production-grade applications engineered with live deployments, scalable backends, and open GitHub repositories.
+            </p>
+          </div>
+
+          <div class="filter-pills" id="project-filters" role="tablist" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn active" data-category="All" role="tab" aria-selected="true">All</button>
+            <button type="button" class="filter-btn" data-category="AI / GenAI" role="tab" aria-selected="false">AI / GenAI</button>
+            <button type="button" class="filter-btn" data-category="Web3" role="tab" aria-selected="false">Web3</button>
+            <button type="button" class="filter-btn" data-category="Full Stack" role="tab" aria-selected="false">Full Stack</button>
+          </div>
+        </div>
+
+        <div id="projects-grid" class="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS SECTION -->
+    <section id="certifications" class="section">
+      <div class="container section-stack">
+        <div class="section-header center">
+          <div class="section-eyebrow eyebrow-emerald">
+            <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"></path>
+              <path d="m9 12 2 2 4-4"></path>
+            </svg>
+            <span>Verified Credentials</span>
+          </div>
+          <h2 class="section-title">
+            Certifications &amp; <span class="gradient-emerald-purple">Hackathons</span>
+          </h2>
+          <p class="section-subtitle">
+            Industry accreditations in Agentic AI, Oracle OCI Foundations, Ethereum Solidity, and Competitive Voice Hackathons.
+          </p>
+        </div>
+
+        <div id="certs-grid" class="certs-grid"></div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section section-alt">
+      <div class="container section-stack">
+        <div class="section-header center">
+          <div class="section-eyebrow eyebrow-cyan">
+            <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+            </svg>
+            <span>Direct Dispatch</span>
+          </div>
+          <h2 class="section-title">
+            Get In <span class="gradient-cyan-pink">Touch</span>
+          </h2>
+          <p class="section-subtitle">
+            Have an AI project, smart contract inquiry, or engineering opportunity? Drop a message below.
+          </p>
+        </div>
+
+        <div class="split-grid">
+          <!-- Direct Contact Info -->
+          <div class="glass-card contact-info-card">
+            <h3 class="card-heading">Contact Information</h3>
+
+            <div class="contact-links">
+              <a href="mailto:bhagatvikas554@gmail.com" class="contact-item hover-cyan">
+                <div class="contact-icon icon-cyan">
+                  <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                  </svg>
+                </div>
+                <div>
+                  <div class="contact-label">Personal Email</div>
+                  <div class="contact-value">bhagatvikas554@gmail.com</div>
+                </div>
+              </a>
+
+              <a
+                href="https://github.com/vikas-bhagat233"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-item hover-purple"
+              >
+                <div class="contact-icon icon-purple">
+                  <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                    <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                  </svg>
+                </div>
+                <div>
+                  <div class="contact-label">GitHub Profile</div>
+                  <div class="contact-value">github.com/vikas-bhagat233</div>
+                </div>
+              </a>
+
+              <div class="contact-item static">
+                <div class="contact-icon icon-pink">
+                  <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path>
+                    <path d="M2 12h20"></path>
+                  </svg>
+                </div>
+                <div>
+                  <div class="contact-label">Location &amp; Campus</div>
+                  <div class="contact-value">Mumbai, Maharashtra &bull; DBIT &rsquo;27</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form Connected to MongoDB Atlas via Express API -->
+          <div class="contact-form-wrap">
+            <form id="contact-form" class="glass-card contact-form" novalidate>
+              <div class="form-header">
+                <h3 class="card-heading">Send a Dispatch</h3>
+                <span id="db-status-badge" class="db-badge db-checking" title="MongoDB Atlas connection status">
+                  <span class="db-dot"></span>
+                  <span id="db-status-text">Checking Atlas...</span>
+                </span>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contact-name" class="form-label">Your Name *</label>
+                  <input
+                    id="contact-name"
+                    name="name"
+                    type="text"
+                    required
+                    minlength="2"
+                    maxlength="100"
+                    placeholder="Vikas / Recruiter / Collaborator"
+                    class="form-input"
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-email" class="form-label">Your Email *</label>
+                  <input
+                    id="contact-email"
+                    name="email"
+                    type="email"
+                    required
+                    maxlength="160"
+                    placeholder="you@company.com"
+                    class="form-input"
+                  />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-subject" class="form-label">Subject</label>
+                <input
+                  id="contact-subject"
+                  name="subject"
+                  type="text"
+                  maxlength="180"
+                  placeholder="Collaboration / Project / Full-Stack & AI Role"
+                  class="form-input"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message" class="form-label">Message *</label>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  rows="5"
+                  required
+                  minlength="5"
+                  maxlength="5000"
+                  placeholder="Hi Vikas, I was impressed by your AMD MI300X RAG and Ethereum smart contracts work..."
+                  class="form-input form-textarea"
+                ></textarea>
+              </div>
+
+              <div id="form-status" class="form-status hidden" role="status" aria-live="polite"></div>
+
+              <button type="submit" id="submit-btn" class="btn btn-primary btn-block">
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="m22 2-7 20-4-9-9-4Z"></path>
+                  <path d="M22 2 11 13"></path>
+                </svg>
+                <span id="submit-btn-text">Dispatch Message</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="pulse-dot cyan"></span>
+        VIKAS BHAGAT &bull; PORTFOLIO
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/vikas-bhagat233" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <span>&bull;</span>
+        <a href="mailto:bhagatvikas554@gmail.com">Email</a>
+        <span>&bull;</span>
+        <a href="#home">Back to Top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PROJECT DETAILS MODAL -->
+  <div id="project-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="project-modal-title">
+    <div class="modal-panel modal-cyan">
+      <div class="modal-header">
+        <div>
+          <span id="project-modal-tag" class="modal-eyebrow text-cyan"></span>
+          <h3 id="project-modal-title" class="modal-title"></h3>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="project-modal" aria-label="Close project details">
+          <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
+          </svg>
+        </button>
+      </div>
+
+      <img id="project-modal-img" src="" alt="" class="modal-hero-img" />
+
+      <div class="modal-section">
+        <h4 class="modal-subhead">Architecture &amp; Engineering:</h4>
+        <p id="project-modal-details" class="modal-body"></p>
+      </div>
+
+      <div class="modal-section">
+        <h4 class="modal-subhead">Technologies Employed:</h4>
+        <div id="project-modal-tech" class="modal-tech-list"></div>
+      </div>
+
+      <div class="modal-actions">
+        <a id="project-modal-github" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+          <span>GitHub Repository</span>
+        </a>
+        <a id="project-modal-live" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+          <span>Launch Live Application</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- CERTIFICATE VIEWER MODAL -->
+  <div id="cert-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="cert-modal-title">
+    <div class="modal-panel modal-emerald">
+      <div class="modal-header">
+        <div>
+          <span id="cert-modal-issuer" class="modal-eyebrow text-emerald"></span>
+          <h3 id="cert-modal-title" class="modal-title"></h3>
+          <p id="cert-modal-id" class="modal-cred-id"></p>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="cert-modal" aria-label="Close certificate viewer">
+          <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
+          </svg>
+        </button>
+      </div>
+
+      <div class="cert-preview-frame">
+        <img id="cert-modal-img" src="" alt="" class="cert-preview-img" />
+      </div>
+
+      <p class="modal-body mono-sm">
+        Authenticated under credential identifier <strong id="cert-modal-id-strong"></strong>.
+      </p>
+
+      <div class="modal-actions">
+        <button type="button" class="btn btn-secondary btn-sm" data-close-modal="cert-modal">
+          Close Viewer
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
